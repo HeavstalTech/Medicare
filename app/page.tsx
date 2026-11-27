@@ -103,7 +103,7 @@ const SITE_CONFIG: {
   chain: 'bsc',
   // Leave empty ('') for clearly labelled Demo Data mode.
   // Paste a valid BSC contract address to enable live DexScreener API & chart embeds.
-  contractAddress: 'Ej1JoKbJisWgiqEYo1CUpsNjQ6FDxSzsfDeBkEFvpump',
+  contractAddress: '0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c',
   demoContractDisplay: '0xMed1careB5C9xK7vP2qR8nL4wZ6tB3mY5cV8hJ1sD4',
   socials: {
     telegram: 'https://t.me/bscalphalaunch26',
