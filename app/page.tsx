@@ -698,6 +698,12 @@ const TOKENOMICS_SLICES = [
  * 4. MAIN APPLICATION COMPONENT
  * ============================================================================
  */
+ 
+const openDeepLink = (url: string) => {
+  window.location.assign(url);
+};
+
+
 export default function App() {
   const [activePage, setActivePage] = useState<string>('home');
   const [marketData, setMarketData] = useState<MarketDataState>(DEMO_MARKET_DATA);
@@ -932,7 +938,7 @@ export default function App() {
           triggerToast('Connected to Phantom');
           return;
         } else if (isMobile) {
-          window.location.href = `https://phantom.app/ul/browse/${encodeURIComponent(currentUrl)}`;
+          openDeepLink(`https://phantom.app/ul/browse/${encodeURIComponent(currentUrl)}`);
           return;
         }
       }
@@ -954,7 +960,7 @@ export default function App() {
           }
         } else if (isMobile) {
           const stripped = currentUrl.replace(/^https?:\/\//, '');
-          window.location.href = `https://metamask.app.link/dapp/${stripped}`;
+          openDeepLink(`https://metamask.app.link/dapp/${stripped}`);
           return;
         }
       }
@@ -977,9 +983,9 @@ export default function App() {
             return;
           }
         } else if (isMobile) {
-          window.location.href = `https://link.trustwallet.com/open_url?coin_id=60&url=${encodeURIComponent(
-            currentUrl
-          )}`;
+          openDeepLink(
+  `https://link.trustwallet.com/open_url?coin_id=60&url=${encodeURIComponent(currentUrl)}`
+);
           return;
         }
       }
